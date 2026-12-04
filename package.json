@@ -24,7 +24,7 @@
     "@plainheart/google-translate-api": "^2.0.0",
     "bing-translate-api": "^4.3.0",
     "franc-min": "5.0.0",
-    "probot": "^12.4.0"
+    "probot": "^14.3.7"
   },
   "devDependencies": {
     "@octokit/graphql": "^7.0.2",
